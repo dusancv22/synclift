@@ -1,0 +1,9 @@
+# Supabase CLI settings for local development (`supabase start`).
+# Every setting not listed here uses the Supabase CLI default.
+project_id = "synclift"
+
+[auth]
+# Where magic links send the user back to. Covers Expo web (`npx expo start --web`),
+# the app's own scheme and Expo Go. Local magic-link emails are viewable at http://127.0.0.1:54324.
+site_url = "http://localhost:8081"
+additional_redirect_urls = ["http://localhost:8081/**", "synclift://**", "exp://**"]

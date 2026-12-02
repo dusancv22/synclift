@@ -1,0 +1,8 @@
+{
+  "name": "synclift-automation",
+  "private": true,
+  "scripts": {
+    "story:ingest:manual": "python scripts/manual_story_ingest.py",
+    "story:sync:supabase": "python scripts/manual_story_sync_to_supabase.py"
+  }
+}

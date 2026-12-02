@@ -1,0 +1,73 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# NuGet
+**/[Pp]ackages/*
+*.nupkg
+**/packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Node
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.expo.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Personal tool settings
+.claude/settings.local.json
+.mcp.json
+
+# Python virtual environments and caches
+.venv*/
+venv/
+__pycache__/
+
+# Release archives
+*.zip
+
+# Local OCR tooling
+.venv-story-ocr/
+.tmp-py/
+scripts/__pycache__/
+
+# Manual weekly screenshot uploads
+uploads/story-screenshots/*
+!uploads/story-screenshots/README.md
+
+# Temp & test artifacts
+mobile/.tmp-expo-web.log
+mobile/e2e-artifacts/
+mobile/test-results/
+mobile/playwright-report/
+supabase/.temp/
+supabase/.branches/
